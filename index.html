@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>Vila Lumina: Arhitectură, Natură, Eleganță.</title>
+  <meta charset="utf-8">
+  <meta name="author" content="Croitoru Mara Elena">
+  <meta name="keywords" content="arhitectură, vilă, confort">
+  <meta name="description" content="portofoliu profesional de arhitectură">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      background-color: rgb(194, 133, 255);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container-fluid {
+      background-color: rgb(217, 195, 255);
+      padding-bottom: 8px;
+    }
+
+    .vila {
+      color: rgb(69, 69, 69);
+    }
+
+    .lumina {
+      color: rgb(179, 0, 255);
+    }
+
+    .navbar-brand {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .navbar-brand .tagline {
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      color: #888;
+    }
+
+    /*CONTAINERUL PĂRINTE(Logo)*/
+    .logo-composite {
+      display: inline-block;
+      position: relative;
+      width: 100px;
+      height: 100px;
+      vertical-align: middle;
+    }
+
+    /*Imagine suprapusă (Logo)*/
+    .logo-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .logo-layer.overlay {
+      width: 50%;
+      height: 50%;
+      top: 25%;
+      left: 25%;
+      z-index: 2;
+    }
+
+    .navbar-brand .logo-composite,
+    .navbar-brand .logo-text-area {
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .navbar-brand .tagline {
+      margin-left: 120px;
+      font-size: 0.8rem;
+      color: #3a3a3a;
+      /*Culoare logo - VILA*/
+      margin: 0;
+      padding: 0;
+      line-height: 1;
+    }
+
+    .navbar-brand:active .tagline {
+      color: #a341ff;
+      /*Culoare logo - LUMINA*/
+    }
+
+    .navbar-nav .nav-link {
+      color: #3d3d3d;
+    }
+
+    .navbar-nav .nav-link:visited {
+      color: #3d3d3d;
+    }
+
+    .header-carousel {
+      height: 85vh;
+      position: relative;
+    }
+
+    .carousel-item img {
+      height: 85vh;
+      width: 100%;
+      object-fit: cover;
+      filter: brightness(0.9);
+    }
+
+    .carousel-indicators [data-bs-target] {
+      background-color: #8A2BE2;
+      opacity: 0.5;
+    }
+
+    .carousel-indicators .active {
+      opacity: 1;
+    }
+
+    .text-accent {
+      color: rgb(132, 0, 188);
+    }
+
+    .d {
+      padding-top: 15px;
+      background-color: rgb(194, 133, 255);
+    }
+
+    .container {
+      padding-top: 5px;
+      background-color: rgb(222, 189, 255);
+      padding-bottom: 5px;
+    }
+
+    .row {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .row1 {
+      margin-left: 15px;
+      margin-right: 15px;
+      display: flex;
+    }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: rgb(194, 133, 255);
+    }
+
+    .textleft {
+      text-align: left;
+    }
+
+    .h4 {
+      padding-bottom: 20px;
+      text-align: center;
+
+    }
+
+    .h4h {
+      padding-bottom: 20px;
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 25px;
+    }
+
+    .social-icon-img {
+      width: 24px;
+      height: 24px;
+      vertical-align: middle;
+    }
+
+    .text-accent {
+      color: #8A2BE2;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link:focus {
+      color: #8A2BE2;
+      transition: color 0.2s ease-in-out;
+    }
+
+    .navbar-nav .nav-link:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .facilitati .p-4 h3 {
+      min-height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-bottom: 0;
+      margin-bottom: 25px;
+    }
+
+    .text-left {
+      text-align: center;
+    }
+
+    .list-unstyled a {
+      color: #4B0082;
+    }
+
+    .list-unstyled a:hover,
+    .list-unstyled a:focus {
+      color: #8A2BE2;
+      text-decoration: underline;
+      transition: color 0.2s ease-in-out;
+    }
+
+    footer .col-md-4 a {
+      color: #8A2BE2;
+      text-decoration: none;
+    }
+
+    footer .col-md-4 a:hover {
+      color: #4B0082;
+      transition: color 0.2s ease-in-out;
+    }
+
+    .card-text {
+      margin-top: 5px;
+    }
+
+    .allscreen {
+      background-color: rgb(222, 189, 255);
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg p-0">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">
+        <span class="logo-composite me-2">
+          <div class="row">
+            <div class="col-md-6 mx-auto text-center">
+              <img src="frame.png" class="logo-layer base img-fluid rounded sm" alt="logo pătrat">
+              <img src="light-bulb.png" class="logo-layer overlay" alt="logo bec">
+            </div>
+          </div>
+        </span>
+        <div class="logo-text-area">
+          <span class="vila text-uppercase">Vila </span><span class="lumina text-uppercase">Lumina</span>
+          <div class="tagline">Designul Devine Refugiu</div>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse w-100" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#despre">Despre Vilă</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#cazare">Camere & Tarife</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#facilitati">Servicii & Spații</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="header-carousel">
+    <div id="vilaLuminaHeader" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="cc - exterior-3558996.jpg" class="d-block w-100"
+            alt="Vila Lumina – Fațadă modernă cu terasă și grădină, integrată în peisajul natural.">
+        </div>
+
+        <div class="carousel-item">
+          <img src="c - hallway.jpg" class="d-block w-100"
+            alt="Living spațios tip open-space cu multă lumină naturală și acces la curtea privată.">
+        </div>
+
+        <div class="carousel-item">
+          <img src="c - interior-kitchen.jpg" class="d-block w-100"
+            alt="Baie de lux, luminată, cu fereastră panoramică spre mare/ocean.">
+        </div>
+
+        <div class="carousel-item">
+          <img src="c - living-room-couch-interior-room-584399.jpeg" class="d-block w-100"
+            alt="Bucătărie și dining modern, cu masă de marmură și scară interioară elegantă.">
+        </div>
+
+        <div class="carousel-item">
+          <img src="c - bath-1818944.jpg" class="d-block w-100"
+            alt="Zonă de dining/relaxare deschisă, cu vedere la grădină și mobilier modern.">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Precedent</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#vilaLuminaHeader" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Următor</span>
+      </button>
+    </div>
+  </header>
+
+  <section id="despre" class="d">
+    <div class="container">
+      <h1 class="text-center mb-3">Vila Lumina</h1>
+      <div class="row align-items-center">
+
+        <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
+          <h2 class="text-accent mb-3">Minimalismul întâlnește natura</h2>
+          <p class="lead">Vila Lumina reprezintă apogeul arhitecturii contemporane. Am creat un spațiu unde liniile
+            curate, simplitatea minimalistă și
+            lumina naturală se împletesc pentru a oferi un refugiu de neuitat. Fiecare element de design a fost ales cu
+            grijă pentru a asigura nu doar estetică,
+            ci și funcționalitate superioară.</p>
+
+          <h2 class="text-accent mt-4">Angajamentul nostru pentru confort</h2>
+          <p class="lead">Ne dedicăm fiecărui oaspete, asigurând un sejur lipsit de griji. De la saltelele premium până
+            la sistemele
+            inteligente de climatizare,
+            fiecare detaliu este proiectat pentru a vă îmbunătăți starea de bine. Vă invităm să vă deconectați și să
+            lăsați spațiul să vă inspire.</p>
+          <h2 class="text-accent mt-4">Ce ne diferențiază:</h2>
+          <ul class="list-unstyled lead">
+            <li><i class="fas fa-check-circle text-success"></i>Design Interior Premiat de Specialiști</li>
+            <li><i class="fas fa-check-circle text-success"></i>Locație Retrasă, Cu Acces La Trasee Montane</li>
+            <li><i class="fas fa-check-circle text-success"></i>Materiale Durabile și Ecologice</li>
+          </ul>
+          <p class="lead">Curățenia și liniștea sunt prioritățile noastre, garantate de locația retrasă.
+            Suntem mai mult decât o cazare; suntem o experiență de design și relaxare.</p>
+        </div>
+
+        <div class="col-lg-5 col-md-12 text-center">
+          <img src="cc - kitchen.jpg" class="img-fluid rounded shadow-lg"
+            alt="Bucătărie și masă de dining din lemn, zonă comună cu design luminos.">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="cazare" class="py-3">
+    <div class="container">
+      <h2 class="text-center mb-3">Camere & Tarife: Alegeți Spațiul Ideal</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="card h-100 shadow-sm">
+            <img src="bathroom.jpg" class="card-img-top" alt="Baie de lux cu vedere panoramică spre ocean.">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title fw-bold text-accent text-center">Suita Zen</h3>
+              <p class="card-text flex-grow-1">Baie privată, design utilitar minimalist. Pat King-size. Ideal pentru
+                șederi confortabile.</p>
+              <p class="fs-4 mb-2">550 Lei/noapte</p>
+              <span class="badge bg-warning text-dark align-self-start">Oferta Săptămânii!</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="card h-100 shadow-sm">
+            <img src="c - bathroom-1826126_1280.jpg" class="card-img-top"
+              alt="Baie modernă cu duș walk-in și finisaje de piatră naturală.">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title fw-bold text-accent text-center">Apartament Design</h3>
+              <p class="card-text flex-grow-1">Spațiu generos, living separat și finisaje de înaltă clasă. Ideal pentru
+                șederi lungi.</p>
+              <p class="fs-4 mb-2">480 Lei/noapte</p>
+              <span class="badge bg-success align-self-start">Disponibil</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="card h-100 shadow-sm">
+            <img src="c - interior-1944348.jpg" class="card-img-top"
+              alt="Cameră de tip mansardă cu bibliotecă și luminator, spațiu pentru lucru.">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title fw-bold text-accent text-center">Loftul Inspirație</h3>
+              <p class="card-text flex-grow-1">Design atipic, ideal pentru work-from-home, cu zone dedicate lecturii și
+                ferestre mari.</p>
+              <p class="fs-4 mb-2">350 Lei/noapte</p>
+              <span class="badge bg-info align-self-start">Popular!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="card h-100 shadow-sm">
+            <img src="interior-living.jpg" class="card-img-top" alt="Living modern cu șemineu și canapea modulară.">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title fw-bold text-accent text-center">Camera Standard</h3>
+              <p class="card-text flex-grow-1">Cea mai accesibilă variantă. Design simplu, curat, cu acces la toate
+                facilitățile comune.</p>
+              <p class="fs-4 mb-2">250 Lei/noapte</p>
+              <span class="badge bg-danger align-self-start">Rezervat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  </section>
+  <section id="facilitati" class="pb-0">
+    <div class="container">
+      <h2 class="text-center mb-3">Servicii & Spații: Facilități Premium</h2>
+
+      <div class="row text-center g-4">
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-wifi fa-3x text-accent mb-3"></i>
+            <div class="text-left"></div>
+            <h3 class="h4">Conectivitate Infinită</h3>
+            <span class="textleft">
+              <p>Internet Wi-Fi gratuit și ultrarapid, prin fibră optică, acoperind integral proprietatea, inclusiv
+                zonele exterioare de terasă.
+                Ideal pentru streaming video 4K și pentru lucrul la distanță (work from home) fără întreruperi.</p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-car fa-3x text-accent mb-3"></i>
+            <h3 class="h4">Parcare Securizată</h3>
+            <span class="textleft">
+              <p>Acces auto privat și locuri de parcare amplasate în curtea interioară a vilei, monitorizate video 24/7.
+                Spațiu garantat pentru până la 4 autoturisme. Siguranța este garantată pe toată durata șederii.</p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-utensils fa-3x text-accent mb-3"></i>
+            <h3 class="h4">Bucătărie Echipată</h3>
+            <span class="textleft">
+              <p>Bucătărie profesională, complet utilată cu aparatură modernă (inducție, cuptor, mașină de spălat vase,
+                aparat de cafea Nespresso),
+                disponibilă oaspeților pentru prepararea meselor. Include o zonă de dining generoasă pentru socializare.
+              </p>
+            </span>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="p-4 bg-white rounded shadow-sm h-100">
+            <i class="fas fa-umbrella-beach fa-3x text-accent mb-3"></i>
+            <h3 class="h4">Terasă & Zonă Relax</h3>
+            <span class="textleft">
+              <p>Terasă exterioară mobilată (lounge) cu vedere panoramică și zonă dedicată pentru grătar (BBQ), ideală
+                pentru seriile liniștite
+                sau socializare în aer liber.</p>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="recenzii" class="py-3 pb-5">
+    <div class="container">
+      <h2 class="text-center mb-3">Ce spun Oaspeții Noștri</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-lg-6 col-md-10">
+          <blockquote class="blockquote p-4 bg-white rounded shadow-sm h-100">
+            <p>"Designul vilei este cu adevărat spectaculos! Am simțit că stăm într-o revistă de arhitectură. Lumina
+              naturală care inundă spațiile este exact ceea ce promite numele. Un refugiu perfect de la agitația
+              orașului."</p>
+            <div class="blockquote-footer mt-3">
+              Andrei Ionescu, <cite title="Sursa">București</cite>
+            </div>
+          </blockquote>
+        </div>
+
+        <div class="col-lg-6 col-md-10">
+          <blockquote class="blockquote p-4 bg-white rounded shadow-sm h-100">
+            <p>"Fiecare detaliu, de la calitatea finisajelor din baie până la patul King-size din Suita Zen, a fost
+              premium. Bucătăria comună este o minune pentru cine iubește gătitul. Cu siguranță ne vom întoarce!"</p>
+            <div class="blockquote-footer mt-3">
+              Maria Popescu, <cite title="Sursa">Cluj-Napoca</cite>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+
+    <div class="allscreen">
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="textalign">
+            <p class="text-uppercase mb-4 fw-bold text-accent">Contact</p>
+
+            <p>Locație: Str. Arhitecților, Nr. 8, Loc. Lumina</p>
+
+            <p>Email:
+              <a href="mailto:rezervari@vilalumina.ro"
+                class="text-accent text-decoration-none">rezervari@vilalumina.ro</a>
+            </p>
+            <p>Telefon:
+              <a href="tel:+40774257864" class="text-accent">+40 774 257 864</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <p class="text-uppercase mb-4 fw-bold text-accent">Navigare</p>
+          <ul class="list-unstyled">
+            <li><a href="#despre" class="text-decoration-none">Despre Vilă</a></li>
+            <li><a href="#cazare" class="text-decoration-none">Camere & Tarife</a></li>
+            <li><a href="#facilitati" class="text-decoration-none">Servicii & Spații</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <p class="text-uppercase mb-4 fw-bold text-accent">Urmărește-ne</p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/?locale=ro_RO" target="_blank" class="me-2">
+              <img src="facebook.png" alt="Facebook" class="social-icon-img">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" class="me-2">
+              <img src="instagram.png" alt="Instagram" class="social-icon-img">
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" class="me-2">
+              <img src="tiktok.png" alt="TikTok" class="social-icon-img">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <div class="row">
+        <div class="col-md-12 text-center">
+          <p class="mb-2">
+            &copy; 2025 Vila Lumina. Toate drepturile rezervate.
+          </p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
